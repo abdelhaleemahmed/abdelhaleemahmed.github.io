@@ -5,1408 +5,289 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ahmed Abdallah – Systems & Open Source Engineer</title>
     <meta name="description" content="Ahmed Abdelhaleem Ahmed Abdallah: senior Linux/Unix systems engineer in Sharjah, UAE. Telecom infrastructure, storage and backup, DevOps automation, and Linux kernel contributor.">
+    <meta name="color-scheme" content="light dark">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f766e'/%3E%3Ctext x='16' y='21.5' font-family='monospace' font-size='14' font-weight='700' text-anchor='middle' fill='white'%3EAA%3C/text%3E%3C/svg%3E">
     <link rel="stylesheet" href="style.css">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script>
+        (function () {
+            var t = localStorage.getItem('theme');
+            if (t) document.documentElement.setAttribute('data-theme', t);
+        })();
+    </script>
 </head>
 <body>
-    <header class="header">
-        <div class="container">
-            <div class="header-top">
-                <div class="header-title-section">
-                    <h1 class="header-title">Ahmed Abdelhaleem Ahmed Abdallah</h1>
-                    <p class="header-subtitle">Senior Linux/Unix Systems Engineer · Linux Kernel Contributor</p>
-                    <p class="header-description">Telecom Infrastructure • Storage & Backup • DevOps Automation • Technical Trainer</p>
-                </div>
-                <button class="theme-toggle" id="themeToggle" title="Toggle dark mode" aria-label="Toggle dark mode">
-                    <i class="fas fa-moon"></i>
-                </button>
-            </div>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="topbar">
+        <div class="wrap topbar-inner">
+            <a class="brand" href="#top">Ahmed Abdallah</a>
+            <nav class="nav" aria-label="Sections">
+                <a href="#work">Work</a>
+                <a href="#upstream">Open source</a>
+                <a href="#experience">Experience</a>
+                <a href="#teaching">Teaching</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <button class="theme" id="theme" type="button" aria-label="Switch between light and dark theme">
+                <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+                <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+            </button>
         </div>
     </header>
 
-    <!-- Hero Section -->
-    <section class="hero-section">
-        <div class="container">
-            <div class="hero-grid">
-                <!-- Left: Profile Avatar & Social Links -->
-                <div class="hero-content-left">
-                    <div class="profile-avatar-container">
-                        <div class="profile-avatar">
-                            <div class="avatar-initials">AA</div>
-                        </div>
-                    </div>
-                    <div class="social-links">
-                        <a href="https://github.com/abdelhaleemahmed" class="social-link github" title="GitHub" aria-label="Visit GitHub" target="_blank" rel="noopener">
-                            <i class="fab fa-github"></i>
-                        </a>
-                        <a href="https://www.linkedin.com/in/ahmed-abdelhaleem-ahmed-abdallah-b0766b69" class="social-link linkedin" title="LinkedIn" aria-label="Visit LinkedIn" target="_blank" rel="noopener">
-                            <i class="fab fa-linkedin"></i>
-                        </a>
-                        <a href="https://abdelhaleemahmed.github.io/blog/" class="social-link" title="Blog" aria-label="Read the blog" target="_blank" rel="noopener">
-                            <i class="fas fa-pen-nib"></i>
-                        </a>
-                        <a href="mailto:ahmedhal@gmail.com" class="social-link email" title="Email" aria-label="Send email">
-                            <i class="fas fa-envelope"></i>
-                        </a>
-                    </div>
+    <main id="main">
+
+        <!-- Hero -->
+        <section class="hero" id="top">
+            <div class="wrap">
+                <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Sharjah, UAE · open to on-site roles</p>
+                <h1>Ahmed Abdelhaleem<br>Ahmed Abdallah</h1>
+                <p class="role">Senior Linux/Unix Systems Engineer · Linux Kernel Contributor</p>
+                <p class="lede">
+                    Twenty years keeping production systems running, from a mobile operator's billing and
+                    charging platforms to SAP infrastructure, and fixing problems at their source. Lately
+                    that has meant patches to the Linux kernel, ReaR, mhVTL and Foreman.
+                </p>
+                <div class="actions">
+                    <a class="btn btn-primary" href="mailto:ahmedhal@gmail.com">Email me</a>
+                    <a class="btn" href="https://github.com/abdelhaleemahmed" target="_blank" rel="noopener">GitHub</a>
+                    <a class="btn" href="https://www.linkedin.com/in/ahmed-abdelhaleem-ahmed-abdallah-b0766b69" target="_blank" rel="noopener">LinkedIn</a>
+                    <a class="btn" href="https://abdelhaleemahmed.github.io/blog/" target="_blank" rel="noopener">Blog</a>
                 </div>
 
-                <!-- Right: Hero Text & CTAs -->
-                <div class="hero-content-right">
-                    <div class="hero-eyebrow">
-                        <span class="eyebrow-badge">
-                            <i class="fas fa-map-marker-alt"></i>
-                            Based in Sharjah, UAE
-                        </span>
-                    </div>
-                    <h1 class="hero-title">Keeping production running, and fixing problems at the source</h1>
-                    <p class="hero-subtitle">20+ years across Linux/Unix, telecom infrastructure, storage, backup and automation. Contributor to the Linux kernel, ReaR, mhVTL and Foreman.</p>
+                <dl class="stats">
+                    <div><dt>Years in production IT</dt><dd>20+</dd></div>
+                    <div><dt>Merged upstream</dt><dd>14</dd></div>
+                    <div><dt>Linux kernel</dt><dd>7.3</dd></div>
+                    <div><dt>Professionals trained</dt><dd>1,000+</dd></div>
+                </dl>
+            </div>
+        </section>
 
-                    <div class="hero-highlights">
-                        <div class="highlight-item">
-                            <i class="fab fa-linux"></i>
-                            <span>Linux & Unix Systems</span>
-                        </div>
-                        <div class="highlight-item">
-                            <i class="fas fa-hdd"></i>
-                            <span>Storage & Backup</span>
-                        </div>
-                        <div class="highlight-item">
-                            <i class="fas fa-cogs"></i>
-                            <span>DevOps & Automation</span>
-                        </div>
-                        <div class="highlight-item">
-                            <i class="fas fa-chalkboard"></i>
-                            <span>Technical Training</span>
-                        </div>
-                    </div>
+        <!-- Selected work -->
+        <section class="section" id="work">
+            <div class="wrap">
+                <header class="section-head">
+                    <p class="label">01 · Selected work</p>
+                    <h2>Things I've built and fixed</h2>
+                </header>
 
-                    <div class="hero-ctas">
-                        <button class="btn btn-primary" onclick="document.querySelector('[data-section=\"projects\"]').click()">
-                            <i class="fas fa-rocket"></i>
-                            View My Work
-                        </button>
-                        <button class="btn btn-secondary" onclick="document.querySelector('[data-section=\"about\"]').click()">
-                            <i class="fas fa-user-circle"></i>
-                            Learn About Me
-                        </button>
+                <article class="feature">
+                    <div class="feature-meta">
+                        <span class="tag tag-accent">Merged in Linux 7.3</span>
+                        <span class="tag">Cc: stable</span>
+                        <code class="hash">27c0f718d3b3</code>
                     </div>
+                    <h3>Linux kernel: a reference leak in the SCSI tape changer driver</h3>
+                    <p>
+                        While testing tape libraries with mhVTL, removed drives refused to go away: a new device at
+                        the same address was rejected and the driver could not be unloaded until a reboot. I traced it
+                        to the <code>ch</code> driver taking a reference on every tape drive and never releasing it,
+                        found that the same leak had been reported in 2022 and never fixed, and sent a clean patch.
+                        Reviewed by Red Hat, merged by the SCSI maintainer, and backported to stable kernels.
+                    </p>
+                    <p class="links">
+                        <a href="https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=27c0f718d3b3c99e6d315308e95d987d0382a8a8" target="_blank" rel="noopener">The commit</a>
+                        <a href="https://abdelhaleemahmed.github.io/blog/" target="_blank" rel="noopener">How I found it</a>
+                    </p>
+                </article>
+
+                <div class="grid">
+                    <article class="card">
+                        <header><h3>mhvtl-console</h3><span class="lang">Python</span></header>
+                        <p>Web console and CLI for mhVTL, the Linux virtual tape library. Creates libraries, loads tapes, drives the robot, exports over iSCSI and shows each drive live while a backup writes. Shipped as an RPM for RHEL 9.</p>
+                        <footer><span class="ver">v3.5.2</span><a href="https://github.com/abdelhaleemahmed/mhvtl-console" target="_blank" rel="noopener">Source</a></footer>
+                    </article>
+                    <article class="card">
+                        <header><h3>bmr-console</h3><span class="lang">Go</span></header>
+                        <p>One static binary that answers the question a machine in bare-metal recovery has to answer: can it receive a restore, and if not, what's wrong? Runs on Windows PE and ReaR rescue systems.</p>
+                        <footer><span class="ver">v1.3.0</span><a href="https://github.com/abdelhaleemahmed/bmr-console" target="_blank" rel="noopener">Source</a></footer>
+                    </article>
+                    <article class="card">
+                        <header><h3>winpe-ssh</h3><span class="lang">PowerShell</span></header>
+                        <p>An SSH server that works inside Windows PE, and a write-up of why Microsoft's own one can't: its privilege-separated child process cannot run there. Makes Windows recovery scriptable.</p>
+                        <footer><span class="ver">root-cause write-up</span><a href="https://github.com/abdelhaleemahmed/winpe-ssh" target="_blank" rel="noopener">Source</a></footer>
+                    </article>
+                    <article class="card">
+                        <header><h3>vmctl</h3><span class="lang">Python</span></header>
+                        <p>Virtual machines as code. Export a VM to YAML or JSON and recreate it, or a whole lab, on VirtualBox, libvirt/KVM, plain QEMU or VMware Workstation with the same commands.</p>
+                        <footer><span class="ver">v4.0.3</span><a href="https://github.com/abdelhaleemahmed/vmctl" target="_blank" rel="noopener">Source</a></footer>
+                    </article>
+                    <article class="card">
+                        <header><h3>Open Orbit</h3><span class="lang">Python · JS</span></header>
+                        <p>A live map of every contribution I've sent upstream, across GitHub, Redmine, Bugzilla and the kernel mailing lists, and where each one stands. Rebuilt every three hours.</p>
+                        <footer><a href="https://abdelhaleemahmed.github.io/open-orbit/" target="_blank" rel="noopener">Open it</a><a href="https://github.com/abdelhaleemahmed/open-orbit" target="_blank" rel="noopener">Source</a></footer>
+                    </article>
+                    <article class="card">
+                        <header><h3>slimv &amp; servewise</h3><span class="lang">Python</span></header>
+                        <p><strong>slimv</strong> shrinks video libraries to H.265/AV1 and checks quality with VMAF before deleting anything. <strong>servewise</strong> is a safe local preview server for static sites.</p>
+                        <footer><span class="ver">v0.3.1 · v1.1.0</span><a href="https://github.com/abdelhaleemahmed/slimv" target="_blank" rel="noopener">slimv</a><a href="https://github.com/abdelhaleemahmed/servewise" target="_blank" rel="noopener">servewise</a></footer>
+                    </article>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Statistics Dashboard -->
-    <section class="statistics-section">
-        <div class="container">
-            <h2 class="stats-title">Impact & Expertise</h2>
-            <div class="stats-grid">
-                <div class="stat-card">
-                    <div class="stat-icon">
-                        <i class="fas fa-calendar-alt"></i>
-                    </div>
-                    <div class="stat-content">
-                        <div class="stat-number" data-target="20">0</div>
-                        <div class="stat-label">Years of Experience</div>
-                    </div>
-                </div>
+        <!-- Upstream -->
+        <section class="section alt" id="upstream">
+            <div class="wrap">
+                <header class="section-head">
+                    <p class="label">02 · Open source</p>
+                    <h2>Upstream contributions</h2>
+                    <p class="sub">Everything is public and tracked live on <a href="https://abdelhaleemahmed.github.io/open-orbit/" target="_blank" rel="noopener">Open Orbit</a>.</p>
+                </header>
+                <ul class="rows">
+                    <li>
+                        <span class="proj">Linux kernel</span>
+                        <span class="what">SCSI changer driver reference leak, merged in 7.3 and tagged for stable</span>
+                        <span class="count">1 merged</span>
+                    </li>
+                    <li>
+                        <span class="proj">mhVTL</span>
+                        <span class="what">SCSI volume-statistics log pages, systemd and barcode fixes, Scalar and Overland library support</span>
+                        <span class="count">6 merged</span>
+                    </li>
+                    <li>
+                        <span class="proj">Relax-and-Recover</span>
+                        <span class="what">GPT disk support for BLOCKCLONE, and a silent <code>sfdisk</code> failure that could mis-restore disks</span>
+                        <span class="count">1 merged</span>
+                    </li>
+                    <li>
+                        <span class="proj">Foreman</span>
+                        <span class="what">Fixes in core and the boot disk plugin, plus 13 root-caused bug reports on provisioning and iPXE</span>
+                        <span class="count">2 merged</span>
+                    </li>
+                    <li>
+                        <span class="proj">Wayfire · Cairo-Dock</span>
+                        <span class="what">A sphere deformation for the cube, a wf-shell network fix, and Wayfire integration fixes</span>
+                        <span class="count">4 merged</span>
+                    </li>
+                    <li>
+                        <span class="proj">Bug reports</span>
+                        <span class="what">Root-cause reports to GNS3, LTFS, fog-proxmox and Foreman KubeVirt</span>
+                        <span class="count">25+ filed</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
 
-                <div class="stat-card">
-                    <div class="stat-icon">
-                        <i class="fas fa-code"></i>
-                    </div>
-                    <div class="stat-content">
-                        <div class="stat-number" data-target="14">0</div>
-                        <div class="stat-label">Upstream Contributions Merged</div>
-                    </div>
-                </div>
+        <!-- Experience -->
+        <section class="section" id="experience">
+            <div class="wrap">
+                <header class="section-head">
+                    <p class="label">03 · Experience</p>
+                    <h2>Where I've worked</h2>
+                </header>
+                <ol class="timeline">
+                    <li>
+                        <span class="when">2018 – now</span>
+                        <div>
+                            <h3>Freelance Systems, DevOps &amp; Embedded Linux Consultant</h3>
+                            <p>Led a DevOps transformation (Ansible, GitLab, OpenStack), migrated an embedded secure-communication platform from PowerPC to ARM, and cut an Odoo payroll run from over six hours to under ten minutes. Upstream open-source work since 2025.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="when">2017</span>
+                        <div>
+                            <h3>Huawei Technologies · Managed Services for Zain Sudan</h3>
+                            <p>Transferred with the outsourcing of Zain's IT operations. Acting team leader of the Unix team, on 24/7 on-call for the platforms behind VAS / IN, billing, charging and fraud management.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="when">2013 – 2016</span>
+                        <div>
+                            <h3>Zain Sudan · Unix System Specialist</h3>
+                            <p>60+ Solaris servers behind billing (TABS / CCBS), mediation, revenue assurance and fraud management. Veritas geo-clusters on EMC VMAX with SRDF, Oracle RAC, and Zain's first VMware platform. <em>Infrastructure Best Engineer 2014.</em></p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="when">2009 – 2012</span>
+                        <div>
+                            <h3>Petrodar Operating Company</h3>
+                            <p>OS team lead on a UAE-based SAP ERP implementation: 20 SPARC servers, Linux, Windows and NetApp SAN. Telecom technician before that.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="when">1999 – 2009</span>
+                        <div>
+                            <h3>Engineering, support and teaching</h3>
+                            <p>B.Eng. in Computer Engineering (2005), with my own Linux distribution, Zoal Linux, as the graduation project. Networking, hardware and teaching roles in Khartoum.</p>
+                        </div>
+                    </li>
+                </ol>
 
-                <div class="stat-card">
-                    <div class="stat-icon">
-                        <i class="fas fa-box-open"></i>
-                    </div>
-                    <div class="stat-content">
-                        <div class="stat-number" data-target="5">0</div>
-                        <div class="stat-label">Open-Source Tools Released</div>
-                    </div>
-                </div>
-
-                <div class="stat-card">
-                    <div class="stat-icon">
-                        <i class="fas fa-users"></i>
-                    </div>
-                    <div class="stat-content">
-                        <div class="stat-number" data-target="1000">0</div>
-                        <div class="stat-label">Students Trained</div>
-                    </div>
+                <div class="skills">
+                    <div><h4>Systems</h4><p>RHEL · Rocky · Ubuntu · Solaris 10 · SPARC · Veritas SF / VCS · Oracle RAC</p></div>
+                    <div><h4>Storage &amp; backup</h4><p>EMC VMAX / SRDF · NetApp · NetBackup · NetWorker · ReaR · Bareos · tape</p></div>
+                    <div><h4>Virtualization</h4><p>VMware vSphere · KVM / QEMU · OpenStack · VirtualBox · Proxmox</p></div>
+                    <div><h4>Automation &amp; code</h4><p>Ansible · Puppet · Foreman · Terraform · GitLab · Python · Go · C</p></div>
+                    <div><h4>Operations</h4><p>24/7 on-call · ITIL Expert · Zabbix · Nagios · Centreon · CIS hardening</p></div>
+                    <div><h4>Certifications</h4><p>ITIL Expert · CCNA · VCP-NV · LPIC-1 · Linux Essentials</p></div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Navigation Tabs -->
-    <nav class="main-navigation">
-        <div class="container">
-            <div class="nav-tabs">
-                <button class="nav-tab active" onclick="showSection('projects')" data-section="projects">
-                    <i class="fas fa-code"></i> Projects
-                </button>
-                <button class="nav-tab" onclick="showSection('documentation')" data-section="documentation">
-                    <i class="fas fa-book"></i> Documentation
-                </button>
-                <button class="nav-tab" onclick="showSection('tutorials')" data-section="tutorials">
-                    <i class="fas fa-graduation-cap"></i> Tutorials
-                </button>
-                <button class="nav-tab" onclick="showSection('tools')" data-section="tools">
-                    <i class="fas fa-tools"></i> Tools & Utilities
-                </button>
-                <button class="nav-tab" onclick="showSection('about')" data-section="about">
-                    <i class="fas fa-user"></i> About
-                </button>
-                <button class="nav-tab" onclick="showSection('contact')" data-section="contact">
-                    <i class="fas fa-envelope"></i> Contact
-                </button>
+        <!-- Teaching -->
+        <section class="section alt" id="teaching">
+            <div class="wrap">
+                <header class="section-head">
+                    <p class="label">04 · Teaching &amp; writing</p>
+                    <h2>Instructor since 2005</h2>
+                    <p class="sub">1,000+ IT professionals trained in RHCE, CCNA, MCSE and embedded Linux courses, including 200–300 Linux students in the last two years. Some of the material is public:</p>
+                </header>
+                <div class="grid grid-small">
+                    <a class="tile" href="https://abdelhaleemahmed.github.io/interactive-tutorials/" target="_blank" rel="noopener">
+                        <h3>Interactive tutorials</h3>
+                        <p>Linux administration, a ready-to-run Linux lab, Vim and YAML for Kubernetes and CI files.</p>
+                    </a>
+                    <a class="tile" href="https://abdelhaleemahmed.github.io/documentation/programming/c-programming/k-and-r-solutions/documentation.html" target="_blank" rel="noopener">
+                        <h3>K&amp;R C solutions</h3>
+                        <p>90 worked solutions to <em>The C Programming Language</em>, with interactive notes.</p>
+                    </a>
+                    <a class="tile" href="https://abdelhaleemahmed.github.io/Arabic-os-learning-platform/" target="_blank" rel="noopener">
+                        <h3>Arabic OS learning platform</h3>
+                        <p>Nine tools for Arabic encodings, BiDi text and OS development, with a bootable OS image.</p>
+                    </a>
+                    <a class="tile" href="https://abdelhaleemahmed.github.io/blog/" target="_blank" rel="noopener">
+                        <h3>Blog</h3>
+                        <p>Write-ups of the projects above, in English and Arabic.</p>
+                    </a>
+                </div>
             </div>
-        </div>
-    </nav>
+        </section>
 
-    <main class="main">
-        <div class="container">
-            
-            <!-- Projects Section -->
-            <section id="projects" class="content-section active">
-                <h2 class="section-title">Featured Projects</h2>
-                <div class="projects-grid">
+        <!-- Contact -->
+        <section class="section contact" id="contact">
+            <div class="wrap">
+                <p class="label">05 · Contact</p>
+                <h2>Let's talk</h2>
+                <p class="sub">Based in Sharjah and open to on-site roles in the UAE. Email is the fastest way to reach me.</p>
+                <a class="mail" href="mailto:ahmedhal@gmail.com">ahmedhal@gmail.com</a>
+                <p class="links">
+                    <a href="https://github.com/abdelhaleemahmed" target="_blank" rel="noopener">GitHub</a>
+                    <a href="https://www.linkedin.com/in/ahmed-abdelhaleem-ahmed-abdallah-b0766b69" target="_blank" rel="noopener">LinkedIn</a>
+                    <a href="https://abdelhaleemahmed.github.io/blog/" target="_blank" rel="noopener">Blog</a>
+                    <a href="https://abdelhaleemahmed.github.io/open-orbit/" target="_blank" rel="noopener">Open Orbit</a>
+                </p>
+            </div>
+        </section>
 
-                    <div class="project-card featured">
-                        <div class="project-header">
-                            <i class="fab fa-linux project-icon"></i>
-                            <h3 class="project-title">Linux Kernel: SCSI Changer Fix</h3>
-                        </div>
-                        <p class="project-description">
-                            Fixed a long-standing reference leak in the SCSI media changer driver (<code>ch</code>): removed tape drives could never be released, which blocked device reuse and module unloading until a reboot. Found while testing tape libraries with mhVTL. Reviewed by Red Hat, merged by the SCSI maintainer, in Linux 7.3 and tagged for stable kernels.
-                        </p>
-                        <div class="project-features">
-                            <span class="feature-tag">Merged in Linux 7.3</span>
-                            <span class="feature-tag">Stable Backport</span>
-                            <span class="feature-tag">Root-Cause Analysis</span>
-                        </div>
-                        <div class="project-tech">
-                            <span class="tech-tag">C</span>
-                            <span class="tech-tag">Linux Kernel</span>
-                            <span class="tech-tag">SCSI</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=27c0f718d3b3c99e6d315308e95d987d0382a8a8" class="link-btn primary" target="_blank" rel="noopener">
-                                <i class="fas fa-code-branch"></i> View Commit
-                            </a>
-                            <a href="https://abdelhaleemahmed.github.io/blog/" class="link-btn secondary" target="_blank" rel="noopener">
-                                <i class="fas fa-pen-nib"></i> Read the Story
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="project-card featured">
-                        <div class="project-header">
-                            <i class="fas fa-tape project-icon"></i>
-                            <h3 class="project-title">mhvtl-console</h3>
-                        </div>
-                        <p class="project-description">
-                            Web console and CLI for mhVTL, the Linux virtual tape library. Creates libraries, loads tapes, drives the robot, exports libraries over iSCSI and shows live drive activity while a backup writes. Packaged as an RPM for RHEL, Rocky and AlmaLinux 9.
-                        </p>
-                        <div class="project-features">
-                            <span class="feature-tag">Web UI + CLI</span>
-                            <span class="feature-tag">iSCSI Export</span>
-                            <span class="feature-tag">RPM Packaged</span>
-                            <span class="feature-tag">v3.5.2</span>
-                        </div>
-                        <div class="project-tech">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">mhVTL</span>
-                            <span class="tech-tag">iSCSI</span>
-                            <span class="tech-tag">RHEL 9</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/abdelhaleemahmed/mhvtl-console" class="link-btn primary" target="_blank" rel="noopener">
-                                <i class="fab fa-github"></i> View Source
-                            </a>
-                            <a href="https://github.com/abdelhaleemahmed/mhvtl-console/releases/latest" class="link-btn secondary" target="_blank" rel="noopener">
-                                <i class="fas fa-download"></i> Releases
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="project-card featured">
-                        <div class="project-header">
-                            <i class="fas fa-life-ring project-icon"></i>
-                            <h3 class="project-title">bmr-console</h3>
-                        </div>
-                        <p class="project-description">
-                            One static binary that answers the key question during a bare-metal recovery: can this machine receive a restore, and if not, what is wrong? Works on Windows PE and ReaR rescue systems, from the CLI or a web page.
-                        </p>
-                        <div class="project-features">
-                            <span class="feature-tag">Single Static Binary</span>
-                            <span class="feature-tag">Windows PE + ReaR</span>
-                            <span class="feature-tag">Bareos Checks</span>
-                        </div>
-                        <div class="project-tech">
-                            <span class="tech-tag">Go</span>
-                            <span class="tech-tag">Bareos</span>
-                            <span class="tech-tag">ReaR</span>
-                            <span class="tech-tag">Windows PE</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/abdelhaleemahmed/bmr-console" class="link-btn primary" target="_blank" rel="noopener">
-                                <i class="fab fa-github"></i> View Source
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="project-card featured">
-                        <div class="project-header">
-                            <i class="fas fa-terminal project-icon"></i>
-                            <h3 class="project-title">winpe-ssh</h3>
-                        </div>
-                        <p class="project-description">
-                            An SSH server that works inside Windows PE, with a documented root-cause analysis of why Win32-OpenSSH cannot serve connections there. Makes Windows bare-metal recovery scriptable over SSH.
-                        </p>
-                        <div class="project-features">
-                            <span class="feature-tag">Root-Cause Write-Up</span>
-                            <span class="feature-tag">Scriptable Recovery</span>
-                        </div>
-                        <div class="project-tech">
-                            <span class="tech-tag">PowerShell</span>
-                            <span class="tech-tag">Windows PE</span>
-                            <span class="tech-tag">OpenSSH</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/abdelhaleemahmed/winpe-ssh" class="link-btn primary" target="_blank" rel="noopener">
-                                <i class="fab fa-github"></i> View Source
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="project-card featured">
-                        <div class="project-header">
-                            <i class="fas fa-server project-icon"></i>
-                            <h3 class="project-title">vmctl</h3>
-                        </div>
-                        <p class="project-description">
-                            Virtual machines as code: export a VM to YAML or JSON and recreate it, or a whole lab, on VirtualBox, libvirt/KVM, plain QEMU or VMware Workstation with the same commands and files.
-                        </p>
-                        <div class="project-features">
-                            <span class="feature-tag">4 Hypervisors</span>
-                            <span class="feature-tag">Config as Code</span>
-                            <span class="feature-tag">v4.0.3</span>
-                        </div>
-                        <div class="project-tech">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">KVM</span>
-                            <span class="tech-tag">VirtualBox</span>
-                            <span class="tech-tag">VMware</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/abdelhaleemahmed/vmctl" class="link-btn primary" target="_blank" rel="noopener">
-                                <i class="fab fa-github"></i> View Source
-                            </a>
-                            <a href="https://github.com/abdelhaleemahmed/vmctl/releases/latest" class="link-btn secondary" target="_blank" rel="noopener">
-                                <i class="fas fa-download"></i> Releases
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="project-card featured">
-                        <div class="project-header">
-                            <i class="fas fa-satellite project-icon"></i>
-                            <h3 class="project-title">Open Orbit</h3>
-                        </div>
-                        <p class="project-description">
-                            A live page that follows every open-source contribution: pull requests, issues and patches across GitHub, Redmine, Bugzilla and the kernel mailing lists, with where each one stands. Updated every three hours by GitHub Actions.
-                        </p>
-                        <div class="project-features">
-                            <span class="feature-tag">70+ Contributions</span>
-                            <span class="feature-tag">Live Tracker</span>
-                        </div>
-                        <div class="project-tech">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">JavaScript</span>
-                            <span class="tech-tag">GitHub Actions</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://abdelhaleemahmed.github.io/open-orbit/" class="link-btn primary" target="_blank" rel="noopener">
-                                <i class="fas fa-external-link-alt"></i> Open Tracker
-                            </a>
-                            <a href="https://github.com/abdelhaleemahmed/open-orbit" class="link-btn secondary" target="_blank" rel="noopener">
-                                <i class="fab fa-github"></i> View Source
-                            </a>
-                        </div>
-                    </div>
-
-                    
-                    <!-- YAML Vim Tutorial -->
-                    <div class="project-card">
-                        <div class="project-header">
-                            <i class="fas fa-graduation-cap project-icon"></i>
-                            <h3 class="project-title">YAML Vim Mastery Tutorial</h3>
-                        </div>
-                        <p class="project-description">
-                            Interactive tutorial for mastering YAML editing in Vim. Complete guide with real-world examples, advanced techniques, and best practices for Kubernetes, Docker Compose, and CI/CD configurations.
-                        </p>
-                        <div class="project-features">
-                            <span class="feature-tag">Interactive Tutorial</span>
-                            <span class="feature-tag">Live Examples</span>
-                            <span class="feature-tag">Best Practices</span>
-                            <span class="feature-tag">Kubernetes Ready</span>
-                        </div>
-                        <div class="project-tech">
-                            <span class="tech-tag">Vim</span>
-                            <span class="tech-tag">YAML</span>
-                            <span class="tech-tag">Kubernetes</span>
-                            <span class="tech-tag">Docker</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://abdelhaleemahmed.github.io/interactive-tutorials/yaml-vim/" class="link-btn primary" target="_blank">
-                                <i class="fas fa-play"></i> Start Tutorial
-                            </a>
-                            <a href="https://github.com/abdelhaleemahmed/interactive-tutorials/tree/main/yaml-vim" class="link-btn secondary" target="_blank" rel="noopener">
-                                <i class="fab fa-github"></i> View Source
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- K&R C Programming Solutions -->
-                    <div class="project-card">
-                        <div class="project-header">
-                            <i class="fab fa-c project-icon"></i>
-                            <h3 class="project-title">K&R C Solutions</h3>
-                        </div>
-                        <p class="project-description">
-                            Interactive documentation for 90 worked solutions to classic C programming problems from "The C Programming Language" by Kernighan & Ritchie. Features collapsible chapters, debugging guides, compiler setup, and editor recommendations.
-                        </p>
-                        <div class="project-features">
-                            <span class="feature-tag">90 Solutions</span>
-                            <span class="feature-tag">Interactive Docs</span>
-                            <span class="feature-tag">Debugging Guides</span>
-                            <span class="feature-tag">Collapsible Chapters</span>
-                        </div>
-                        <div class="project-tech">
-                            <span class="tech-tag">C</span>
-                            <span class="tech-tag">GDB</span>
-                            <span class="tech-tag">LLDB</span>
-                            <span class="tech-tag">Valgrind</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://abdelhaleemahmed.github.io/documentation/programming/c-programming/k-and-r-solutions/documentation.html" class="link-btn primary" target="_blank">
-                                <i class="fas fa-book-open"></i> View Documentation
-                            </a>
-                            <a href="https://github.com/abdelhaleemahmed/documentation/tree/main/programming/c-programming" class="link-btn secondary" target="_blank">
-                                <i class="fab fa-github"></i> Source Code
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Tools & Utilities Project -->
-                    <div class="project-card">
-                        <div class="project-header">
-                            <i class="fas fa-tools project-icon"></i>
-                            <h3 class="project-title">Tools & Utilities</h3>
-                        </div>
-                        <p class="project-description">
-                            Landing page for my standalone command-line tools, each maintained in its own repository with its own releases.
-                        </p>
-                        <div class="project-features">
-                            <span class="feature-tag">Standalone Repos</span>
-                            <span class="feature-tag">Versioned Releases</span>
-                        </div>
-                        <div class="project-tech">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">Go</span>
-                            <span class="tech-tag">PowerShell</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/abdelhaleemahmed/tools-utilities" class="link-btn primary" target="_blank">
-                                <i class="fab fa-github"></i> View Repository
-                            </a>
-                            <a href="https://abdelhaleemahmed.github.io/tools-utilities/" class="link-btn secondary" target="_blank">
-                                <i class="fas fa-external-link-alt"></i> Tools Page
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Documentation Hub -->
-                    <div class="project-card">
-                        <div class="project-header">
-                            <i class="fas fa-book-open project-icon"></i>
-                            <h3 class="project-title">Documentation Hub</h3>
-                        </div>
-                        <p class="project-description">
-                            Documentation site with C programming material (including the K&R solutions) and a YAML and JSON guide with a cheat sheet.
-                        </p>
-                        <div class="project-features">
-                            <span class="feature-tag">C Programming</span>
-                            <span class="feature-tag">YAML & JSON Guide</span>
-                        </div>
-                        <div class="project-tech">
-                            <span class="tech-tag">C</span>
-                            <span class="tech-tag">YAML</span>
-                            <span class="tech-tag">JSON</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://abdelhaleemahmed.github.io/documentation/" class="link-btn primary" target="_blank">
-                                <i class="fas fa-book"></i> Browse Docs
-                            </a>
-                            <a href="https://github.com/abdelhaleemahmed/documentation" class="link-btn secondary" target="_blank">
-                                <i class="fab fa-github"></i> View Source
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Arabic OS Learning Platform -->
-                    <div class="project-card">
-                        <div class="project-header">
-                            <i class="fas fa-globe project-icon"></i>
-                            <h3 class="project-title">Arabic OS Learning Platform</h3>
-                        </div>
-                        <p class="project-description">
-                            Educational platform for Arabic computing and OS development. Features 9 interactive tools for learning encodings (CP1256, UTF-8), BiDi text, Arabic typography, kernel debugging, and assembly programming. Includes bootable OS image and comprehensive bilingual documentation.
-                        </p>
-                        <div class="project-features">
-                            <span class="feature-tag">9 Interactive Tools</span>
-                            <span class="feature-tag">Bootable OS</span>
-                            <span class="feature-tag">Bilingual UI</span>
-                            <span class="feature-tag">221-Page Manual</span>
-                        </div>
-                        <div class="project-tech">
-                            <span class="tech-tag">Arabic Computing</span>
-                            <span class="tech-tag">x86 Assembly</span>
-                            <span class="tech-tag">JavaScript</span>
-                            <span class="tech-tag">QEMU</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://abdelhaleemahmed.github.io/Arabic-os-learning-platform/" class="link-btn primary" target="_blank">
-                                <i class="fas fa-rocket"></i> Launch Platform
-                            </a>
-                            <a href="https://github.com/abdelhaleemahmed/Arabic-os-learning-platform" class="link-btn secondary" target="_blank">
-                                <i class="fab fa-github"></i> View Source
-                            </a>
-                        </div>
-                    </div>
-
-                </div>
-            </section>
-
-            <!-- Documentation Section -->
-            <section id="documentation" class="content-section">
-                <h2 class="section-title">Documentation Collections</h2>
-                <div class="doc-categories">
-                    
-                    <div class="category-section">
-                        <h3 class="category-title">
-                            <i class="fas fa-code"></i> Programming & Configuration
-                        </h3>
-                        <div class="docs-grid">
-                            <div class="doc-card">
-                                <div class="doc-header">
-                                    <i class="fab fa-c"></i>
-                                    <h4>K&R C Programming Solutions</h4>
-                                </div>
-                                <p>90 complete C programming solutions based on "The C Programming Language" by Kernighan & Ritchie with interactive documentation, compiler guides, and debugging techniques.</p>
-                                <div class="doc-stats">
-                                    <span><i class="fas fa-file-alt"></i> 90 Programs</span>
-                                    <span><i class="fas fa-code"></i> 7 Chapters</span>
-                                </div>
-                                <div class="doc-links">
-                                    <a href="https://abdelhaleemahmed.github.io/documentation/programming/c-programming/k-and-r-solutions/documentation.html" class="doc-btn primary" target="_blank">
-                                        <i class="fas fa-book-open"></i> View Solutions
-                                    </a>
-                                    <a href="https://github.com/abdelhaleemahmed/documentation/tree/main/programming/c-programming" class="doc-btn secondary" target="_blank">
-                                        <i class="fab fa-github"></i> GitHub Repo
-                                    </a>
-                                </div>
-                            </div>
-
-                            <div class="doc-card">
-                                <div class="doc-header">
-                                    <i class="fas fa-file-code"></i>
-                                    <h4>YAML & JSON Guide</h4>
-                                </div>
-                                <p>A practical guide to YAML and JSON for configuration files, with a quick-reference cheat sheet.</p>
-                                <div class="doc-stats">
-                                    <span><i class="fas fa-file-alt"></i> Guide + Cheat Sheet</span>
-                                </div>
-                                <div class="doc-links">
-                                    <a href="https://abdelhaleemahmed.github.io/documentation/programming/yaml-json-guide/" class="doc-btn primary" target="_blank" rel="noopener">
-                                        <i class="fas fa-book-open"></i> Read Guide
-                                    </a>
-                                    <a href="https://github.com/abdelhaleemahmed/documentation/tree/main/programming/yaml-json-guide" class="doc-btn secondary" target="_blank" rel="noopener">
-                                        <i class="fab fa-github"></i> Source
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
-            </section>
-
-            <!-- Tutorials Section -->
-            <section id="tutorials" class="content-section">
-                <h2 class="section-title">Interactive Tutorials</h2>
-                <div class="tutorials-grid">
-
-                    <div class="tutorial-card featured">
-                        <div class="tutorial-header">
-                            <i class="fas fa-graduation-cap project-icon"></i>
-                            <h3 class="tutorial-title">Tutorials Hub</h3>
-                            <span class="tutorial-level intermediate">All Tutorials</span>
-                        </div>
-                        <p class="tutorial-description">
-                            Complete collection of interactive tutorials covering Vim mastery, YAML configuration, Linux administration, and more.
-                        </p>
-                        <div class="tutorial-stats">
-                            <span><i class="fas fa-book-open"></i> Multiple Topics</span>
-                            <span><i class="fas fa-layer-group"></i> Organized by Subject</span>
-                            <span><i class="fas fa-check-circle"></i> Structured Learning</span>
-                        </div>
-                        <div class="tutorial-links">
-                            <a href="https://abdelhaleemahmed.github.io/interactive-tutorials/" class="tutorial-btn primary" target="_blank">
-                                <i class="fas fa-play"></i> Browse Tutorials
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="tutorial-card featured">
-                        <div class="tutorial-header">
-                            <i class="fas fa-terminal project-icon"></i>
-                            <h3 class="tutorial-title">YAML Vim Mastery</h3>
-                            <span class="tutorial-level advanced">Advanced</span>
-                        </div>
-                        <p class="tutorial-description">
-                            Master YAML editing in Vim with interactive examples, real-world scenarios, and advanced techniques.
-                        </p>
-                        <div class="tutorial-stats">
-                            <span><i class="fas fa-clock"></i> ~45 min</span>
-                            <span><i class="fas fa-tasks"></i> 6 Sections</span>
-                            <span><i class="fas fa-code"></i> Interactive</span>
-                        </div>
-                        <div class="tutorial-progress">
-                            <div class="progress-bar">
-                                <div class="progress-fill" style="width: 0%"></div>
-                            </div>
-                            <span class="progress-text">Not Started</span>
-                        </div>
-                        <div class="tutorial-links">
-                            <a href="https://abdelhaleemahmed.github.io/interactive-tutorials/yaml-vim/" class="tutorial-btn primary">
-                                <i class="fas fa-play"></i> Start Tutorial
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="tutorial-card featured">
-                        <div class="tutorial-header">
-                            <i class="fab fa-c project-icon"></i>
-                            <h3 class="tutorial-title">K&R C Programming</h3>
-                            <span class="tutorial-level beginner">Beginner to Advanced</span>
-                        </div>
-                        <p class="tutorial-description">
-                            Worked solutions to the K&R C exercises: 90 programs. Includes compiler guides, editor setup, and debugging techniques.
-                        </p>
-                        <div class="tutorial-stats">
-                            <span><i class="fas fa-code"></i> 90 Programs</span>
-                            <span><i class="fas fa-tasks"></i> 7 Chapters</span>
-                            <span><i class="fas fa-check-circle"></i> Complete</span>
-                        </div>
-                        <div class="tutorial-progress">
-                            <div class="progress-bar">
-                                <div class="progress-fill" style="width: 100%"></div>
-                            </div>
-                            <span class="progress-text">Complete</span>
-                        </div>
-                        <div class="tutorial-links">
-                            <a href="https://abdelhaleemahmed.github.io/documentation/programming/c-programming/k-and-r-solutions/documentation.html" class="tutorial-btn primary" target="_blank">
-                                <i class="fas fa-book-open"></i> View Tutorial
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="tutorial-card featured">
-                        <div class="tutorial-header">
-                            <i class="fab fa-linux project-icon"></i>
-                            <h3 class="tutorial-title">Linux System Administration</h3>
-                            <span class="tutorial-level intermediate">Intermediate</span>
-                        </div>
-                        <p class="tutorial-description">
-                            Comprehensive Linux administration tutorial covering system management, networking, permissions, user accounts, and security best practices.
-                        </p>
-                        <div class="tutorial-stats">
-                            <span><i class="fas fa-graduation-cap"></i> Advanced Topics</span>
-                            <span><i class="fas fa-tasks"></i> 12+ Sections</span>
-                            <span><i class="fas fa-check-circle"></i> Complete</span>
-                        </div>
-                        <div class="tutorial-links">
-                            <a href="https://abdelhaleemahmed.github.io/interactive-tutorials/linux-admin-complete/" class="tutorial-btn primary" target="_blank">
-                                <i class="fas fa-book-open"></i> Start Tutorial
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="tutorial-card featured">
-                        <div class="tutorial-header">
-                            <i class="fas fa-server project-icon"></i>
-                            <h3 class="tutorial-title">Linux Practical Environment</h3>
-                            <span class="tutorial-level beginner">Beginner to Advanced</span>
-                        </div>
-                        <p class="tutorial-description">
-                            Complete Alpine Linux environment with QEMU emulator. Download a ready-to-run VM with comprehensive documentation. Self-contained - works on Windows, Linux, and macOS.
-                        </p>
-                        <div class="tutorial-stats">
-                            <span><i class="fas fa-download"></i> 233MB Download</span>
-                            <span><i class="fas fa-box"></i> QEMU + Alpine Linux</span>
-                            <span><i class="fas fa-book"></i> Full Documentation</span>
-                        </div>
-                        <div class="tutorial-links">
-                            <a href="https://abdelhaleemahmed.github.io/interactive-tutorials/linux-environment/" class="tutorial-btn primary" target="_blank">
-                                <i class="fas fa-rocket"></i> View Environment
-                            </a>
-                        </div>
-                    </div>
-
-                </div>
-            </section>
-
-            <!-- Tools Section -->
-            <section id="tools" class="content-section">
-                <h2 class="section-title">Tools & Utilities</h2>
-                <div class="tools-categories">
-                    
-                    <div class="category-section">
-                        <h3 class="category-title">
-                            <i class="fas fa-hdd"></i> Backup, Recovery & Virtualization
-                        </h3>
-                        <div class="tools-grid">
-                            <div class="tool-card">
-                                <div class="tool-header">
-                                    <i class="fas fa-tape"></i>
-                                    <h4>mhvtl-console</h4>
-                                </div>
-                                <p>Web console and CLI for the mhVTL virtual tape library (v3.5.2).</p>
-                                <div class="tool-links">
-                                    <a href="https://github.com/abdelhaleemahmed/mhvtl-console" class="tool-btn primary" target="_blank" rel="noopener">
-                                        <i class="fab fa-github"></i> View Source
-                                    </a>
-                                </div>
-                            </div>
-                            <div class="tool-card">
-                                <div class="tool-header">
-                                    <i class="fas fa-life-ring"></i>
-                                    <h4>bmr-console</h4>
-                                </div>
-                                <p>Bare-metal recovery readiness check for Windows PE and ReaR (Go, v1.3.0).</p>
-                                <div class="tool-links">
-                                    <a href="https://github.com/abdelhaleemahmed/bmr-console" class="tool-btn primary" target="_blank" rel="noopener">
-                                        <i class="fab fa-github"></i> View Source
-                                    </a>
-                                </div>
-                            </div>
-                            <div class="tool-card">
-                                <div class="tool-header">
-                                    <i class="fas fa-terminal"></i>
-                                    <h4>winpe-ssh</h4>
-                                </div>
-                                <p>SSH server for Windows PE, with a root-cause write-up.</p>
-                                <div class="tool-links">
-                                    <a href="https://github.com/abdelhaleemahmed/winpe-ssh" class="tool-btn primary" target="_blank" rel="noopener">
-                                        <i class="fab fa-github"></i> View Source
-                                    </a>
-                                </div>
-                            </div>
-                            <div class="tool-card">
-                                <div class="tool-header">
-                                    <i class="fas fa-server"></i>
-                                    <h4>vmctl</h4>
-                                </div>
-                                <p>Virtual machines as code across four hypervisors (v4.0.3).</p>
-                                <div class="tool-links">
-                                    <a href="https://github.com/abdelhaleemahmed/vmctl" class="tool-btn primary" target="_blank" rel="noopener">
-                                        <i class="fab fa-github"></i> View Source
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="category-section">
-                        <h3 class="category-title">
-                            <i class="fas fa-toolbox"></i> Everyday Tools
-                        </h3>
-                        <div class="tools-grid">
-                            <div class="tool-card">
-                                <div class="tool-header">
-                                    <i class="fas fa-film"></i>
-                                    <h4>slimv</h4>
-                                </div>
-                                <p>Shrink video libraries to H.265/AV1 without visible quality loss, checked with VMAF (v0.3.1).</p>
-                                <div class="tool-links">
-                                    <a href="https://github.com/abdelhaleemahmed/slimv" class="tool-btn primary" target="_blank" rel="noopener">
-                                        <i class="fab fa-github"></i> View Source
-                                    </a>
-                                </div>
-                            </div>
-                            <div class="tool-card">
-                                <div class="tool-header">
-                                    <i class="fas fa-globe"></i>
-                                    <h4>servewise</h4>
-                                </div>
-                                <p>Safe local preview server for built static sites: no caching, first free port, version self-check (v1.1.0).</p>
-                                <div class="tool-links">
-                                    <a href="https://github.com/abdelhaleemahmed/servewise" class="tool-btn primary" target="_blank" rel="noopener">
-                                        <i class="fab fa-github"></i> View Source
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
-            </section>
-
-            <!-- About Section -->
-            <section id="about" class="content-section">
-                <h2 class="section-title">About Me</h2>
-                <div class="about-container">
-                    
-                    <div class="about-header">
-                        <h3 class="about-title">Senior Linux/Unix Systems Engineer</h3>
-                        <p class="about-tagline">20+ years keeping production systems running, and fixing problems at the source</p>
-                    </div>
-
-                    <div class="about-intro">
-                        <p>I'm a systems engineer based in Sharjah, UAE. I spent more than four years on the core IT platforms of a mobile operator, Zain Sudan: first as the operator's Unix specialist, then in Huawei's Managed Services team after Zain outsourced its IT operations. That meant 24/7 on-call for the Solaris and Linux estate behind billing, charging, mediation, revenue assurance and fraud management. Since 2018 I've worked as a freelance consultant on DevOps automation, embedded Linux and ERP performance, and in 2026 I started contributing upstream, including a fix merged into the Linux kernel.</p>
-                    </div>
-
-                    <div class="expertise-section">
-                        <h4 class="expertise-title">Core Expertise</h4>
-                        <div class="expertise-grid">
-                            <div class="expertise-category">
-                                <h5><i class="fas fa-server"></i> Linux & Unix</h5>
-                                <p>RHEL / Rocky Linux, Ubuntu, Solaris 10 on SPARC and x86, Veritas SF / VCS clustering</p>
-                            </div>
-                            <div class="expertise-category">
-                                <h5><i class="fas fa-hdd"></i> Storage & Backup</h5>
-                                <p>EMC VMAX / SRDF, NetApp, NetBackup, NetWorker, ReaR, Bareos, tape libraries</p>
-                            </div>
-                            <div class="expertise-category">
-                                <h5><i class="fas fa-cloud"></i> Virtualization</h5>
-                                <p>VMware vSphere (started Zain Sudan's VMware platform), KVM / QEMU, OpenStack</p>
-                            </div>
-                            <div class="expertise-category">
-                                <h5><i class="fas fa-cogs"></i> Automation</h5>
-                                <p>Ansible, Puppet, Foreman, Terraform, Packer, GitLab, Python, Go</p>
-                            </div>
-                            <div class="expertise-category">
-                                <h5><i class="fas fa-database"></i> Enterprise Systems</h5>
-                                <p>Oracle RAC, SAP infrastructure, Odoo ERP performance tuning</p>
-                            </div>
-                            <div class="expertise-category">
-                                <h5><i class="fas fa-graduation-cap"></i> Training</h5>
-                                <p>Instructor for RHCE, CCNA, MCSE and embedded Linux courses since 2005</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="technology-journey">
-                        <h4 class="journey-title">Career Timeline</h4>
-                        <div class="timeline">
-                            <div class="timeline-item">
-                                <div class="timeline-year">2005</div>
-                                <div class="timeline-content">
-                                    <h5>Zoal Linux</h5>
-                                    <p>Built my own Linux distribution from scratch as my B.Eng. graduation project</p>
-                                </div>
-                            </div>
-                            <div class="timeline-item">
-                                <div class="timeline-year">2009–2012</div>
-                                <div class="timeline-content">
-                                    <h5>Petrodar: SAP Infrastructure</h5>
-                                    <p>OS team lead on a UAE-based SAP ERP implementation: SPARC, Linux, Windows and NetApp</p>
-                                </div>
-                            </div>
-                            <div class="timeline-item">
-                                <div class="timeline-year">2013–2017</div>
-                                <div class="timeline-content">
-                                    <h5>Zain Sudan & Huawei Managed Services</h5>
-                                    <p>Unix specialist on the operator's core platforms; acting team leader after the move to Huawei MS</p>
-                                </div>
-                            </div>
-                            <div class="timeline-item">
-                                <div class="timeline-year">2018–2025</div>
-                                <div class="timeline-content">
-                                    <h5>Freelance Consultant</h5>
-                                    <p>DevOps transformation, embedded Linux migration (PowerPC to ARM) and Odoo performance work</p>
-                                </div>
-                            </div>
-                            <div class="timeline-item">
-                                <div class="timeline-year">2026</div>
-                                <div class="timeline-content">
-                                    <h5>Linux Kernel Contributor</h5>
-                                    <p>SCSI fix merged in Linux 7.3, plus merged work in ReaR, mhVTL and Foreman</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
-            </section>
-
-            <!-- Contact Form Section -->
-            <section id="contact" class="content-section contact-section">
-                <div class="contact-container">
-                    <div class="contact-header">
-                        <h2 class="contact-title">Get In Touch</h2>
-                        <p class="contact-description">Have a question or project in mind? I'd love to hear from you. Fill in the form to open a ready-to-send email in your mail app, or write to me directly.</p>
-                    </div>
-
-                    <div class="contact-content">
-                        <!-- Contact Info Cards -->
-                        <div class="contact-info">
-                            <div class="info-card">
-                                <div class="info-icon">
-                                    <i class="fas fa-envelope"></i>
-                                </div>
-                                <div class="info-text">
-                                    <h4>Email</h4>
-                                    <p><a href="mailto:ahmedhal@gmail.com">ahmedhal@gmail.com</a></p>
-                                </div>
-                            </div>
-
-                            <div class="info-card">
-                                <div class="info-icon">
-                                    <i class="fas fa-map-marker-alt"></i>
-                                </div>
-                                <div class="info-text">
-                                    <h4>Location</h4>
-                                    <p>Sharjah, UAE: open to on-site roles in the UAE</p>
-                                </div>
-                            </div>
-
-                            <div class="info-card">
-                                <div class="info-icon">
-                                    <i class="fas fa-clock"></i>
-                                </div>
-                                <div class="info-text">
-                                    <h4>Response Time</h4>
-                                    <p>Usually within 24 hours</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Contact Form -->
-                        <form id="contactForm" class="contact-form" novalidate>
-                            <div class="form-group">
-                                <label for="name">Full Name *</label>
-                                <input type="text" id="name" name="name" placeholder="Your name" required>
-                                <span class="error-message" id="nameError"></span>
-                            </div>
-
-                            <div class="form-group">
-                                <label for="email">Email Address *</label>
-                                <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
-                                <span class="error-message" id="emailError"></span>
-                            </div>
-
-                            <div class="form-group">
-                                <label for="subject">Subject *</label>
-                                <input type="text" id="subject" name="subject" placeholder="What is this about?" required>
-                                <span class="error-message" id="subjectError"></span>
-                            </div>
-
-                            <div class="form-group">
-                                <label for="message">Message *</label>
-                                <textarea id="message" name="message" placeholder="Your message here..." rows="6" required></textarea>
-                                <span class="error-message" id="messageError"></span>
-                                <span class="char-count"><span id="charCount">0</span>/1000</span>
-                            </div>
-
-                            <div class="form-actions">
-                                <button type="submit" class="btn btn-primary">
-                                    <i class="fas fa-paper-plane"></i>
-                                    Open in Email App
-                                </button>
-                                <button type="reset" class="btn btn-secondary">
-                                    <i class="fas fa-redo"></i>
-                                    Clear Form
-                                </button>
-                            </div>
-
-                            <div class="form-status" id="formStatus"></div>
-                        </form>
-                    </div>
-                </div>
-            </section>
-
-        </div>
     </main>
 
     <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <p>&copy; 2026 Ahmed Abdallah. Systems engineering, open source and teaching material.</p>
-                <div class="social-links">
-                    <a href="https://github.com/abdelhaleemahmed" target="_blank" class="social-link" title="GitHub Profile">
-                        <i class="fab fa-github"></i>
-                    </a>
-                    <a href="mailto:ahmedhal@gmail.com" class="social-link" title="Email Contact">
-                        <i class="fas fa-envelope"></i>
-                    </a>
-                    <a href="https://www.linkedin.com/in/ahmed-abdelhaleem-ahmed-abdallah-b0766b69" target="_blank" rel="noopener" class="social-link" title="LinkedIn">
-                        <i class="fab fa-linkedin"></i>
-                    </a>
-                    <a href="https://abdelhaleemahmed.github.io/blog/" target="_blank" rel="noopener" class="social-link" title="Blog">
-                        <i class="fas fa-pen-nib"></i>
-                    </a>
-                    <a href="https://abdelhaleemahmed.github.io/tools-utilities/" class="social-link" title="Tools Repository">
-                        <i class="fas fa-tools"></i>
-                    </a>
-                </div>
-            </div>
+        <div class="wrap">
+            <p>© 2026 Ahmed Abdelhaleem Ahmed Abdallah</p>
         </div>
     </footer>
 
     <script>
-        // Section switching functionality
-        function showSection(sectionId) {
-            // Hide all sections
-            const sections = document.querySelectorAll('.content-section');
-            sections.forEach(section => {
-                section.classList.remove('active');
-            });
-
-            // Remove active class from all tabs
-            const tabs = document.querySelectorAll('.nav-tab');
-            tabs.forEach(tab => {
-                tab.classList.remove('active');
-            });
-
-            // Show selected section
-            document.getElementById(sectionId).classList.add('active');
-            
-            // Activate clicked tab
-            const activeTab = document.querySelector(`[data-section="${sectionId}"]`);
-            if (activeTab) {
-                activeTab.classList.add('active');
-            }
-
-            // Trigger animations for newly shown section
-            const newSection = document.getElementById(sectionId);
-            const cards = newSection.querySelectorAll('.project-card, .doc-card, .tutorial-card, .tool-card');
-            cards.forEach((card, index) => {
-                card.style.opacity = '0';
-                card.style.transform = 'translateY(20px)';
-                setTimeout(() => {
-                    card.style.opacity = '1';
-                    card.style.transform = 'translateY(0)';
-                }, index * 100);
-            });
-
-            // Scroll to navigation area (not to top)
-            const navigation = document.querySelector('.main-navigation');
-            if (navigation) {
-                navigation.scrollIntoView({ behavior: 'smooth', block: 'start' });
-            }
-        }
-
-        // Enhanced animation on scroll with intersection observer
-        const observerOptions = {
-            threshold: 0.1,
-            rootMargin: '0px 0px -50px 0px'
-        };
-
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
-                }
-            });
-        }, observerOptions);
-
-        // Initialize animations
-        document.addEventListener('DOMContentLoaded', () => {
-            const allCards = document.querySelectorAll('.project-card, .doc-card, .tutorial-card, .tool-card');
-            
-            // Observe all cards for scroll animations
-            allCards.forEach(card => {
-                observer.observe(card);
-            });
-
-            // Initial animation for visible section
-            const activeSection = document.querySelector('.content-section.active');
-            const initialCards = activeSection.querySelectorAll('.project-card, .doc-card, .tutorial-card, .tool-card');
-            initialCards.forEach((card, index) => {
-                setTimeout(() => {
-                    card.classList.add('visible');
-                }, index * 150);
-            });
-
-            // Tutorial progress simulation (for demo)
-            const progressBars = document.querySelectorAll('.progress-fill');
-            progressBars.forEach(bar => {
-                const randomProgress = Math.floor(Math.random() * 100);
-                setTimeout(() => {
-                    bar.style.width = randomProgress + '%';
-                    const progressText = bar.parentElement.nextElementSibling;
-                    if (progressText) {
-                        if (randomProgress === 0) {
-                            progressText.textContent = 'Not Started';
-                        } else if (randomProgress < 100) {
-                            progressText.textContent = `${randomProgress}% Complete`;
-                        } else {
-                            progressText.textContent = 'Completed';
-                        }
-                    }
-                }, 1000);
-            });
+        document.getElementById('theme').addEventListener('click', function () {
+            var root = document.documentElement;
+            var current = root.getAttribute('data-theme') ||
+                (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+            var next = current === 'dark' ? 'light' : 'dark';
+            root.setAttribute('data-theme', next);
+            localStorage.setItem('theme', next);
         });
-
-        // Keyboard navigation for accessibility
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'Tab') {
-                document.body.classList.add('keyboard-navigation');
-            }
-            
-            // Navigate sections with arrow keys when focused on tabs
-            if (e.target.classList.contains('nav-tab')) {
-                const tabs = Array.from(document.querySelectorAll('.nav-tab'));
-                const currentIndex = tabs.indexOf(e.target);
-                
-                if (e.key === 'ArrowRight' && currentIndex < tabs.length - 1) {
-                    e.preventDefault();
-                    tabs[currentIndex + 1].click();
-                    tabs[currentIndex + 1].focus();
-                } else if (e.key === 'ArrowLeft' && currentIndex > 0) {
-                    e.preventDefault();
-                    tabs[currentIndex - 1].click();
-                    tabs[currentIndex - 1].focus();
-                }
-            }
-        });
-
-        document.addEventListener('mousedown', () => {
-            document.body.classList.remove('keyboard-navigation');
-        });
-
-        // Enhanced hover effects
-        const enhanceHoverEffects = () => {
-            const allCards = document.querySelectorAll('.project-card:not(.coming-soon), .doc-card:not(.coming-soon), .tutorial-card:not(.coming-soon), .tool-card:not(.coming-soon)');
-            allCards.forEach(card => {
-                card.addEventListener('mouseenter', () => {
-                    card.style.transform = 'translateY(-8px) scale(1.02)';
-                });
-                
-                card.addEventListener('mouseleave', () => {
-                    card.style.transform = 'translateY(0) scale(1)';
-                });
-            });
-        };
-
-        // Initialize hover effects
-        enhanceHoverEffects();
-
-        // URL hash navigation
-        window.addEventListener('hashchange', () => {
-            const hash = window.location.hash.substring(1);
-            if (hash && document.getElementById(hash)) {
-                showSection(hash);
-            }
-        });
-
-        // Check for initial hash
-        if (window.location.hash) {
-            const initialSection = window.location.hash.substring(1);
-            if (document.getElementById(initialSection)) {
-                showSection(initialSection);
-            }
-        }
-
-        // Dark Mode Implementation
-        class ThemeManager {
-            constructor() {
-                this.themeToggle = document.getElementById('themeToggle');
-                this.htmlElement = document.documentElement;
-                this.storageKey = 'theme-preference';
-                this.init();
-            }
-
-            init() {
-                // Load saved preference or use system preference
-                const savedTheme = localStorage.getItem(this.storageKey);
-                const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-                const prefersDark = savedTheme ? savedTheme === 'dark' : systemPrefersDark;
-
-                if (prefersDark) {
-                    this.setDarkMode(true);
-                }
-
-                // Add event listener for theme toggle
-                if (this.themeToggle) {
-                    this.themeToggle.addEventListener('click', () => this.toggleTheme());
-                }
-
-                // Listen for system theme changes
-                window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e) => {
-                    if (!localStorage.getItem(this.storageKey)) {
-                        this.setDarkMode(e.matches);
-                    }
-                });
-            }
-
-            toggleTheme() {
-                const isDarkMode = this.htmlElement.getAttribute('data-theme') === 'dark';
-                this.setDarkMode(!isDarkMode);
-                localStorage.setItem(this.storageKey, isDarkMode ? 'light' : 'dark');
-            }
-
-            setDarkMode(isDark) {
-                if (isDark) {
-                    this.htmlElement.setAttribute('data-theme', 'dark');
-                    if (this.themeToggle) {
-                        this.themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
-                        this.themeToggle.title = 'Switch to light mode';
-                    }
-                } else {
-                    this.htmlElement.removeAttribute('data-theme');
-                    if (this.themeToggle) {
-                        this.themeToggle.innerHTML = '<i class="fas fa-moon"></i>';
-                        this.themeToggle.title = 'Switch to dark mode';
-                    }
-                }
-            }
-        }
-
-        // Initialize theme manager on page load
-        document.addEventListener('DOMContentLoaded', () => {
-            new ThemeManager();
-        });
-
-        // Initialize if already loaded
-        if (document.readyState !== 'loading') {
-            new ThemeManager();
-        }
-
-        // Animated Counter for Statistics
-        class StatisticsCounter {
-            constructor() {
-                this.counters = document.querySelectorAll('.stat-number[data-target]');
-                this.isInitialized = false;
-                this.init();
-            }
-
-            init() {
-                // Use Intersection Observer to trigger animation when stats are in view
-                const observer = new IntersectionObserver((entries) => {
-                    entries.forEach(entry => {
-                        if (entry.isIntersecting && !this.isInitialized) {
-                            this.isInitialized = true;
-                            this.startCounters();
-                            observer.unobserve(entry.target);
-                        }
-                    });
-                }, {
-                    threshold: 0.3
-                });
-
-                // Observe the statistics section
-                const statsSection = document.querySelector('.statistics-section');
-                if (statsSection) {
-                    observer.observe(statsSection);
-                }
-            }
-
-            startCounters() {
-                this.counters.forEach(counter => {
-                    const target = parseInt(counter.getAttribute('data-target'));
-                    this.animateCounter(counter, target);
-                });
-            }
-
-            animateCounter(element, target) {
-                const duration = 2000; // 2 seconds
-                const start = 0;
-                const startTime = performance.now();
-
-                const animate = (currentTime) => {
-                    const elapsed = currentTime - startTime;
-                    const progress = Math.min(elapsed / duration, 1);
-
-                    // Easing function for smooth animation
-                    const easeOutQuad = progress => 1 - (1 - progress) * (1 - progress);
-                    const eased = easeOutQuad(progress);
-
-                    const current = Math.floor(start + (target - start) * eased);
-                    element.textContent = current.toLocaleString();
-
-                    if (progress < 1) {
-                        requestAnimationFrame(animate);
-                    } else {
-                        element.textContent = target.toLocaleString();
-                    }
-                };
-
-                requestAnimationFrame(animate);
-            }
-        }
-
-        // Initialize statistics counter
-        document.addEventListener('DOMContentLoaded', () => {
-            new StatisticsCounter();
-        });
-
-        // Initialize if already loaded
-        if (document.readyState !== 'loading') {
-            new StatisticsCounter();
-        }
-
-        // Contact Form Validation
-        class ContactFormHandler {
-            constructor() {
-                this.form = document.getElementById('contactForm');
-                this.messageField = document.getElementById('message');
-                this.charCount = document.getElementById('charCount');
-                this.formStatus = document.getElementById('formStatus');
-                this.fields = ['name', 'email', 'subject', 'message'];
-                this.maxChars = 1000;
-                this.init();
-            }
-
-            init() {
-                if (!this.form) return;
-
-                // Character counter
-                if (this.messageField) {
-                    this.messageField.addEventListener('input', (e) => this.updateCharCount(e));
-                }
-
-                // Form submission
-                this.form.addEventListener('submit', (e) => this.handleSubmit(e));
-
-                // Real-time validation on blur
-                this.fields.forEach(fieldName => {
-                    const field = document.getElementById(fieldName);
-                    if (field) {
-                        field.addEventListener('blur', () => this.validateField(fieldName));
-                        field.addEventListener('input', () => this.clearError(fieldName));
-                    }
-                });
-            }
-
-            updateCharCount(e) {
-                const count = e.target.value.length;
-                if (count > this.maxChars) {
-                    e.target.value = e.target.value.substring(0, this.maxChars);
-                    return;
-                }
-                if (this.charCount) {
-                    this.charCount.textContent = count;
-                }
-            }
-
-            validateField(fieldName) {
-                const field = document.getElementById(fieldName);
-                const errorElement = document.getElementById(fieldName + 'Error');
-                let isValid = true;
-                let errorMessage = '';
-
-                if (!field.value.trim()) {
-                    isValid = false;
-                    errorMessage = 'This field is required';
-                } else if (fieldName === 'email') {
-                    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-                    if (!emailRegex.test(field.value)) {
-                        isValid = false;
-                        errorMessage = 'Please enter a valid email address';
-                    }
-                } else if (fieldName === 'name') {
-                    if (field.value.trim().length < 2) {
-                        isValid = false;
-                        errorMessage = 'Name must be at least 2 characters';
-                    }
-                } else if (fieldName === 'message') {
-                    if (field.value.trim().length < 10) {
-                        isValid = false;
-                        errorMessage = 'Message must be at least 10 characters';
-                    }
-                }
-
-                if (errorElement) {
-                    if (!isValid) {
-                        errorElement.textContent = errorMessage;
-                        errorElement.classList.add('show');
-                        field.style.borderColor = '#e74c3c';
-                    } else {
-                        errorElement.classList.remove('show');
-                        field.style.borderColor = '';
-                    }
-                }
-
-                return isValid;
-            }
-
-            clearError(fieldName) {
-                const errorElement = document.getElementById(fieldName + 'Error');
-                if (errorElement && errorElement.classList.contains('show')) {
-                    const field = document.getElementById(fieldName);
-                    if (field.value.trim()) {
-                        errorElement.classList.remove('show');
-                        field.style.borderColor = '';
-                    }
-                }
-            }
-
-            validateAll() {
-                let isValid = true;
-                this.fields.forEach(fieldName => {
-                    if (!this.validateField(fieldName)) {
-                        isValid = false;
-                    }
-                });
-                return isValid;
-            }
-
-            handleSubmit(e) {
-                e.preventDefault();
-
-                if (!this.validateAll()) {
-                    this.showStatus('Please fix the errors above', 'error');
-                    return;
-                }
-
-                // Open the visitor's mail app with the message filled in
-                const name = document.getElementById('name').value.trim();
-                const email = document.getElementById('email').value.trim();
-                const subject = document.getElementById('subject').value.trim();
-                const message = document.getElementById('message').value.trim();
-                const body = message + '\n\n' + name + ' <' + email + '>';
-                window.location.href = 'mailto:ahmedhal@gmail.com'
-                    + '?subject=' + encodeURIComponent(subject)
-                    + '&body=' + encodeURIComponent(body);
-                this.showStatus('Your email app should now open with the message ready to send. If it does not, write to ahmedhal@gmail.com.', 'success');
-            }
-
-            showStatus(message, type) {
-                if (!this.formStatus) return;
-                this.formStatus.textContent = message;
-                this.formStatus.className = 'form-status ' + type;
-            }
-        }
-
-        // Initialize contact form
-        document.addEventListener('DOMContentLoaded', () => {
-            new ContactFormHandler();
-        });
-
-        // Initialize if already loaded
-        if (document.readyState !== 'loading') {
-            new ContactFormHandler();
-        }
     </script>
 </body>
 </html>
